@@ -24,6 +24,32 @@ Prefix: `Ctrl-G` (press, release, then the key). `Ctrl-G` twice sends a literal 
 
 Copy mode: `v` start selection, `y` copy to the system clipboard.
 
+### Sessions
+
+From the shell:
+
+| Command | Action |
+| --- | --- |
+| `tmux new -s work` | New session named `work` |
+| `tmux new -A -s work` | Attach to `work`, or create it |
+| `tmux attach -t work` | Attach to `work` |
+| `tmux attach` | Attach to the most recent session |
+| `tmux ls` | List sessions |
+| `tmux rename-session -t work dev` | Rename a session |
+| `tmux kill-session -t work` | Kill a session |
+| `tmux kill-session -a` | Kill all sessions except the current one |
+| `tmux kill-server` | Kill all sessions |
+
+Inside tmux:
+
+| Keys | Action |
+| --- | --- |
+| `Prefix d` | Detach (session keeps running) |
+| `Prefix w` | Session / window tree (`x` kills the highlighted one) |
+| `Prefix (` / `Prefix )` | Previous / next session |
+| `Prefix $` | Rename session |
+| `Prefix :` | Command prompt, e.g. `new -s work` |
+
 ## Neovim
 
 Leader: `Space`.
